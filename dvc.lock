@@ -173,16 +173,16 @@ stages:
     outs:
     - path: models/candidate.joblib
       hash: md5
-      md5: 60bf0f1c20cb6f34add9986ebb6b84fa
-      size: 19602
+      md5: a01d94993451e61cae40b9d29925fc18
+      size: 19603
     - path: reports/optuna_trials.csv
       hash: md5
-      md5: 08ff909f2fef30ad10056cb27c3983e7
+      md5: 8ece1c33bc3f363a531e94b3d65786b9
       size: 6452
     - path: reports/train.json
       hash: md5
-      md5: a2d08c959d3e61cbbb7e6186d0895f8f
-      size: 4198
+      md5: 68bd90bcaf358f51b69ef619d14a2400
+      size: 4181
   evaluate:
     cmd: python -m src.train.evaluate
     deps:
@@ -193,8 +193,8 @@ stages:
       nfiles: 3
     - path: models/candidate.joblib
       hash: md5
-      md5: 60bf0f1c20cb6f34add9986ebb6b84fa
-      size: 19602
+      md5: a01d94993451e61cae40b9d29925fc18
+      size: 19603
     - path: src/explain.py
       hash: md5
       md5: e144f263ec3ca3d58b1ff78a06cd7403
@@ -228,15 +228,15 @@ stages:
       size: 36069
     - path: reports/curves.json
       hash: md5
-      md5: cf2b6e28e55d3aedb795e123515e6a2c
+      md5: 52c448de3041b56494052c54d95a3647
       size: 8065
     - path: reports/metrics.json
       hash: md5
-      md5: 602a8025c43cef60ca2e7c337f2da0e0
+      md5: 1970b3804fd3c20b549a31bff480d52a
       size: 298
     - path: reports/model_comparison.md
       hash: md5
-      md5: 5af2ff13f48a80336ce21bfb221d2da5
+      md5: a96b392ffb3ccd4fd858b805e87458c9
       size: 1123
     - path: reports/shap_summary.png
       hash: md5

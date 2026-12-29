@@ -1,7 +1,7 @@
 {
   "promoted": true,
   "reason": "no production model yet; candidate passed all sanity checks",
-  "decided_at": "2026-11-23T19:02:02+00:00",
+  "decided_at": "2026-12-29T14:57:35+00:00",
   "candidate": {
     "meta": {
       "family": "logreg",
@@ -10,16 +10,16 @@
         "C": 0.04054544520480108,
         "max_iter": 2000
       },
-      "run_id": "79b5ce4f46634b30be56d1c68da0a9ad",
-      "registry_version": "1",
-      "trained_at": "2026-11-23T19:01:22+00:00",
+      "run_id": "a9e6e6120d994c5cbb8b41674b141b04",
+      "registry_version": "42",
+      "trained_at": "2026-12-29T14:56:51+00:00",
       "val_metrics": {
         "val_roc_auc": 0.834560846754962,
         "val_pr_auc": 0.641752903069161,
         "val_precision": 0.35180412371134023,
         "val_recall": 0.9715302491103203,
         "val_f1": 0.5165562913907285,
-        "val_brier": 0.16569959511352883,
+        "val_brier": 0.16569959511364507,
         "val_threshold": 0.13,
         "val_cost_per_customer": 40.491958372753075
       }
@@ -31,7 +31,7 @@
       "Male": 0.8551626934493252
     },
     "group_auc_gap": 0.0021245398930369586,
-    "latency_p95_ms": 8.908363349988235,
+    "latency_p95_ms": 8.071184599992876,
     "failed": []
   },
   "production": null
